@@ -4,6 +4,8 @@ A Python Turtle Graphics project that recreates a Hirst-inspired spot painting u
 
 ## Preview
 
+![Hirst Spot Painting](image.jpg)
+
 The program creates a colourful grid of 100 dots, arranged in 10 rows and 10 columns. Each dot is randomly assigned a colour from a custom RGB palette.
 
 ## How It Works
